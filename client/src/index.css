@@ -9,15 +9,15 @@
     background-attachment: fixed;
     background-color: var(--secondary-color);
     font-family: Nunito Sans, Verdana, sans-serif;
-    height: 100vh;
-    --main-color: rgb(217, 29, 242);
-    --secondary-color: rgb(3, 1, 64);
+    min-height: 100vh;
+    --main-color: rgb(210, 75, 15);
+    --secondary-color: rgb(20, 55, 20);
     --primary: var(--main-color);
-    --primary-hover: rgb(111, 28, 166);
-    --primary-focus: rgb(217, 29, 242);
+    --primary-hover: rgb(170, 55, 10);
+    --primary-focus: rgb(210, 75, 15);
     --secondary: var(--secondary-color);
-    --secondary-hover: rgb(4, 66, 191);
-    --secondary-focus: rgb(111, 28, 166);
+    --secondary-hover: rgb(30, 80, 30);
+    --secondary-focus: rgb(20, 55, 20);
     --h1-color: white;
     --h2-color: white;
     --h3-color: white;
@@ -75,4 +75,28 @@
 
 #root select {
     width: 400px;
+}
+
+.status-message {
+    color: white;
+    text-align: center;
+    font-size: 1.2em;
+    padding: 40px;
+}
+
+.events-page {
+    width: 100%;
+    padding: 20px;
+    text-align: center;
+}
+
+.events-page h2 {
+    color: white;
+    margin-bottom: 20px;
+}
+
+.events-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
 }

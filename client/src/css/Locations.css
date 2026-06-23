@@ -18,7 +18,7 @@ svg polygon {
 }
 
 svg polygon:hover {
-    fill: rgba(55, 216, 232, 0.2);
+    fill: rgba(240, 140, 30, 0.3);
 }
 
 .venue1-button-overlay {

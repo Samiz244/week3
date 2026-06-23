@@ -1,17 +1,46 @@
 .event-information {
     position: relative;
-    width: 350px;
-    height: 350px;
+    width: 300px;
+    height: 300px;
     padding: 0px;
     margin: 20px;
-    border: 2px solid white;
-    border-radius: 0px;
+    border: 2px solid rgba(210, 75, 15, 0.6);
+    border-radius: 8px;
+    background-color: rgba(20, 55, 20, 0.85);
+    overflow: hidden;
 }
 
-.event-information img {
-    width: 100%;
+.event-card-content {
+    padding: 25px;
     height: 100%;
-    object-fit: cover;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.event-category {
+    background-color: var(--main-color);
+    color: white;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.75em;
+    font-weight: 700;
+    text-transform: uppercase;
+    display: inline-block;
+    margin-bottom: 15px;
+    width: fit-content;
+}
+
+.event-card-content h3 {
+    color: white;
+    margin-bottom: 10px;
+}
+
+.event-date {
+    font-size: 0.82em;
+    color: rgba(255, 255, 255, 0.75);
+    margin-top: 8px;
 }
 
 .event-information-overlay {
@@ -19,7 +48,7 @@
     bottom: 0;
     left: 100%;
     right: 0;
-    background-color: var(--primary);
+    background-color: var(--main-color);
     overflow: hidden;
     width: 0;
     height: 100%;
@@ -37,21 +66,22 @@
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
+    width: 85%;
 }
 
-.text i {
-    margin-right: 10px;
+.text h3 {
+    color: white;
+    margin-bottom: 10px;
 }
 
 .text p {
     color: white;
-    margin-top: 10px;
+    margin-top: 8px;
+    font-size: 0.9em;
+    line-height: 1.4;
 }
 
-.negative-time-remaining {
-    background-color: red;
-    color: white;
-    font-weight: 700;
-    padding: 10px;
-    text-align: center;
+.text .event-date {
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 0.8em;
 }

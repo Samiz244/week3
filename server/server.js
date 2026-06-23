@@ -1,12 +1,15 @@
 import express from 'express'
 import path from 'path'
+import { fileURLToPath } from 'url'
 import favicon from 'serve-favicon'
 import dotenv from 'dotenv'
+import locationsRouter from './routes/locationsRouter.js'
+import eventsRouter from './routes/eventsRouter.js'
 
-// import the router from your routes file
+const __filename = fileURLToPath(import.meta.url)
+const __dirname = path.dirname(__filename)
 
-
-dotenv.config()
+dotenv.config({ path: path.resolve(__dirname, '../.env') })
 
 const PORT = process.env.PORT || 3000
 
@@ -22,8 +25,8 @@ else if (process.env.NODE_ENV === 'production') {
     app.use(express.static('public'))
 }
 
-// specify the api path for the server to use
-
+app.use('/api/locations', locationsRouter)
+app.use('/api/events', eventsRouter)
 
 if (process.env.NODE_ENV === 'production') {
     app.get('/*', (_, res) =>
